@@ -78,9 +78,9 @@ export interface SearchRecord {
   summary: string
 }
 
-const USER_KEY = "bytesint_user_session"
-const HISTORY_KEY = "bytesint_search_history"
-const AUTH_EVENT = "bytesint-auth-change"
+const USER_KEY = "breach_user_session"
+const HISTORY_KEY = "breach_search_history"
+const AUTH_EVENT = "breach-auth-change"
 
 export const AVATAR_OPTIONS = [
   { id: "shield", label: "Sentinel", icon: "ph:shield-check-fill" },
@@ -93,7 +93,7 @@ export const AVATAR_OPTIONS = [
 
 function generateApiKey(): string {
   const chars = "abcdef0123456789"
-  let key = "bytes_live_"
+  let key = "breach_live_"
   for (let i = 0; i < 24; i++) {
     key += chars[Math.floor(Math.random() * chars.length)]
   }
@@ -108,6 +108,7 @@ export function getUser(): UserProfile | null {
     const clearAuthCookie = () => {
       try {
         if (typeof document !== "undefined") {
+          document.cookie = "breach_auth=; Path=/; Max-Age=0; SameSite=Lax; expires=Thu, 01 Jan 1970 00:00:00 GMT"
           document.cookie = "bytesint_auth=; Path=/; Max-Age=0; SameSite=Lax; expires=Thu, 01 Jan 1970 00:00:00 GMT"
         }
       } catch {}
@@ -145,7 +146,7 @@ export function getUser(): UserProfile | null {
             const rawProfile: UserProfile = {
               username: String(parsed.username || "operator").trim(),
               displayName: String(parsed.displayName || parsed.username || "Operator"),
-              email: String(parsed.email || `${parsed.username}@discord.bytesint.xyz`),
+              email: String(parsed.email || `${parsed.username}@discord.breach.love`),
               avatar: String(parsed.avatar || "terminal"),
               credits: existingCredits,
               plan: String(parsed.plan || "Discord Operator"),
@@ -176,6 +177,8 @@ export function getUser(): UserProfile | null {
     const raw =
       localStorage.getItem(USER_KEY) ||
       sessionStorage.getItem(USER_KEY) ||
+      localStorage.getItem("bytesint_user_session") ||
+      sessionStorage.getItem("bytesint_user_session") ||
       localStorage.getItem("detrace_user_session")
 
     if (raw) {
@@ -198,7 +201,7 @@ export function getUser(): UserProfile | null {
         const userObj: UserProfile = {
           username: u,
           displayName: u,
-          email: `${u.toLowerCase()}@bytesint.xyz`,
+          email: `${u.toLowerCase()}@breach.love`,
           avatar: "terminal",
           credits: DAILY_CREDITS,
           plan: "Free Tier",
@@ -216,7 +219,7 @@ export function getUser(): UserProfile | null {
         const userObj: UserProfile = {
           username: u,
           displayName: String(parsed.displayName || u),
-          email: String(parsed.email || `${u.toLowerCase()}@bytesint.xyz`),
+          email: String(parsed.email || `${u.toLowerCase()}@breach.love`),
           avatar: String(parsed.avatar || "terminal"),
           credits: typeof parsed.credits === "number" ? parsed.credits : DAILY_CREDITS,
           plan: String(parsed.plan || "Free Tier"),
@@ -253,7 +256,7 @@ export function getUser(): UserProfile | null {
             const userProfile: UserProfile = {
               username: String(parsed.username || "operator").trim(),
               displayName: String(parsed.displayName || parsed.username || "Operator"),
-              email: String(parsed.email || `${parsed.username}@discord.bytesint.xyz`),
+              email: String(parsed.email || `${parsed.username}@discord.breach.love`),
               avatar: String(parsed.avatar || "terminal"),
               credits: typeof parsed.credits === "number" ? parsed.credits : 100,
               plan: String(parsed.plan || "Discord Operator"),
@@ -358,7 +361,7 @@ export function login(username: string, email?: string): UserProfile {
   const profile: UserProfile = {
     username: cleanUser,
     displayName: cleanUser,
-    email: email?.trim() || `${cleanUser.toLowerCase()}@bytesint.xyz`,
+    email: email?.trim() || `${cleanUser.toLowerCase()}@breach.love`,
     avatar: "terminal",
     credits: DAILY_CREDITS, // 20 crediti al primo accesso
     dailyCredits: DAILY_CREDITS,
@@ -374,9 +377,12 @@ export function login(username: string, email?: string): UserProfile {
 
 export function logout(): void {
   localStorage.removeItem(USER_KEY)
+  localStorage.removeItem("bytesint_user_session")
   sessionStorage.removeItem(USER_KEY)
+  sessionStorage.removeItem("bytesint_user_session")
   try {
     if (typeof document !== "undefined") {
+      document.cookie = "breach_auth=; Path=/; Max-Age=0; SameSite=Lax; expires=Thu, 01 Jan 1970 00:00:00 GMT"
       document.cookie = "bytesint_auth=; Path=/; Max-Age=0; SameSite=Lax; expires=Thu, 01 Jan 1970 00:00:00 GMT"
     }
   } catch {}

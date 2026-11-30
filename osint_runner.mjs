@@ -1015,7 +1015,7 @@ export async function handleApiRequest(req, res) {
 
         const username = dUser.username || `discord_${dUser.id.slice(-4)}`
         const displayName = dUser.global_name || dUser.username || username
-        const email = dUser.email || `${username.toLowerCase()}@discord.bytesint.xyz`
+        const email = dUser.email || `${username.toLowerCase()}@discord.breach.love`
 
         const userPayload = {
           username,
@@ -1035,7 +1035,10 @@ export async function handleApiRequest(req, res) {
         const redirectUrl = `/dashboard?auth=discord_success&session=${encodeURIComponent(encodedPayload)}`
 
         // Expire any lingering cookie to prevent stale session overwrites
-        res.setHeader("Set-Cookie", "bytesint_auth=; Path=/; Max-Age=0; SameSite=Lax; expires=Thu, 01 Jan 1970 00:00:00 GMT")
+        res.setHeader("Set-Cookie", [
+          "breach_auth=; Path=/; Max-Age=0; SameSite=Lax; expires=Thu, 01 Jan 1970 00:00:00 GMT",
+          "bytesint_auth=; Path=/; Max-Age=0; SameSite=Lax; expires=Thu, 01 Jan 1970 00:00:00 GMT"
+        ])
 
         // Immediate 302 Redirect to Dashboard (no getting stuck on splash screen)
         res.writeHead(302, {
@@ -1056,8 +1059,11 @@ export async function handleApiRequest(req, res) {
   </div>
   <script>
     try {
+      localStorage.setItem("breach_user_session", JSON.stringify(${JSON.stringify(userPayload)}));
+      sessionStorage.setItem("breach_user_session", JSON.stringify(${JSON.stringify(userPayload)}));
       localStorage.setItem("bytesint_user_session", JSON.stringify(${JSON.stringify(userPayload)}));
       sessionStorage.setItem("bytesint_user_session", JSON.stringify(${JSON.stringify(userPayload)}));
+      window.dispatchEvent(new Event("breach-auth-change"));
       window.dispatchEvent(new Event("bytesint-auth-change"));
     } catch(e) {}
     window.location.replace("${redirectUrl}");

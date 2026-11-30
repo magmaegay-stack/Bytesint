@@ -74,7 +74,7 @@ export function Turnstile({ onVerify }: { onVerify: (ok: boolean) => void }) {
       <div ref={host} />
       {failed ? <p className="text-sm text-white/60">The check could not load. The buttons stay off until it does.</p> : null}
       <p className="max-w-sm text-center text-xs font-light text-white/45">
-        Interactive preview widget from Cloudflare. It does not open a bytesint.xyz account and nothing you type is stored.
+        Interactive preview widget from Cloudflare. It does not open a breach.love account and nothing you type is stored.
       </p>
     </div>
   )

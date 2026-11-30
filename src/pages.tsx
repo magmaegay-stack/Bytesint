@@ -269,7 +269,7 @@ export function DiscordPage() {
 
 const docs = [
   { icon: "fa6-solid:magnifying-glass", title: "Seeds", copy: "Phone, email, username, name, wallet, domain, IP, and public image. One kind of question. The seed is the start of a line, not the whole answer." },
-  { icon: "fa6-solid:book-open", title: "Public side", copy: "bytesint.xyz reads public context and names the page or record on the same line. A hit without a source is not a result." },
+  { icon: "fa6-solid:book-open", title: "Public side", copy: "breach.love reads public context and names the page or record on the same line. A hit without a source is not a result." },
   { icon: "fa6-solid:link", title: "Keep the link", copy: "Open the origin, quote it, or throw the line out. The link is part of the note." },
   { icon: "fa6-solid:wallet", title: "Credits", copy: "Starter, Basic, and Plus are the starter packs. Pro, Business, and Ultimate are the advanced packs. Payment is one-time. Plus adds a daily IntelX cap. Ultimate lookups are unlimited. Starter and Basic do not include IntelX." },
   { icon: "fa6-solid:file-lines", title: "PDF", copy: "Every pack can export a PDF. The export is the lines you kept, still source-linked." },
@@ -300,10 +300,10 @@ const legal: Record<string, { icon: string; kicker: string; title: string; block
     kicker: "Terms of Service",
     title: "The deal, in plain lines.",
     blocks: [
-      "bytesint.xyz is an OSINT workspace for public, source-linked context. Packs are one-time payments. There is no monthly plan.",
+      "breach.love is an OSINT workspace for public, source-linked context. Packs are one-time payments. There is no monthly plan.",
       "You use it for lookups you are allowed to run. A phone number, email, username, name, wallet, domain, IP, or public image is a seed. The useful part is the context that can be tied back to a source.",
       "Credits on Starter, Basic, Plus, Pro, Business, and Ultimate match the prices published on the pricing page. IntelX access follows that page: absent on Starter and Basic, capped on Plus, included on Pro, Business, and Ultimate, unlimited on Ultimate.",
-      "This marketing preview does not submit the forms to a server, does not store a password, and does not run a lookup. The live service, when you use it, is bytesint.xyz.",
+      "This marketing preview does not submit the forms to a server, does not store a password, and does not run a lookup. The live service, when you use it, is breach.love.",
     ],
   },
   privacy: {
@@ -311,9 +311,9 @@ const legal: Record<string, { icon: string; kicker: string; title: string; block
     kicker: "Privacy Policy",
     title: "What this preview holds.",
     blocks: [
-      "The sign-in and register screens keep a username in session storage so the dashboard can greet you. The password is not saved. Closing the tab clears it. No account is created on bytesint.xyz.",
+      "The sign-in and register screens keep a username in session storage so the dashboard can greet you. The password is not saved. Closing the tab clears it. No account is created on breach.love.",
       "The one-time code is generated in the page so the register steps can be walked through. No email is sent.",
-      "The Cloudflare Turnstile widget is Cloudflare’s published interactive test widget. It is there to gate the button. It is not a production site key for bytesint.xyz.",
+      "The Cloudflare Turnstile widget is Cloudflare’s published interactive test widget. It is there to gate the button. It is not a production site key for breach.love.",
       "A contact note stays in the browser. It is not transmitted. The product itself is built around public records and keeps the source next to the line. Do not put a secret into a seed.",
     ],
   },
@@ -322,7 +322,7 @@ const legal: Record<string, { icon: string; kicker: string; title: string; block
     kicker: "Legal notice",
     title: "Who is speaking.",
     blocks: [
-      "This site is the bytesint.xyz marketing preview. It describes an OSINT workspace that turns public data into source-linked context.",
+      "This site is the breach.love marketing preview. It describes an OSINT workspace that turns public data into source-linked context.",
       "No company registration number, postal address, or phone is published in this preview. Reach the product through the contact page rather than a guessed inbox.",
       "Prices shown are the published one-time packs. They are not an offer of a subscription. Nothing on these pages is legal advice about a specific lookup.",
     ],
@@ -332,7 +332,7 @@ const legal: Record<string, { icon: string; kicker: string; title: string; block
     kicker: "EULA",
     title: "License to use the workspace.",
     blocks: [
-      "You receive a personal, non-transferable license to use the bytesint.xyz workspace interface for lawful review of public information.",
+      "You receive a personal, non-transferable license to use the breach.love workspace interface for lawful review of public information.",
       "You do not get the right to break access controls, to present a line without its source, or to resell the packs as a different product.",
       "PDF export, credits, and IntelX access are limited to what the pack you bought includes. Priority support is on Business and Ultimate only.",
       "The license ends if the use is unlawful or if the account is closed. This preview adds nothing beyond the screens you can click through.",

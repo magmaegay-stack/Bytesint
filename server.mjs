@@ -69,7 +69,7 @@ const server = createServer(async (req, res) => {
 
   let pathname = "/"
   try {
-    pathname = decodeURIComponent(new URL(req.url, `http://${req.headers.host || "bytesint.xyz"}`).pathname)
+    pathname = decodeURIComponent(new URL(req.url, `http://${req.headers.host || "breach.love"}`).pathname)
   } catch {
     res.writeHead(400)
     res.end("bad request")
@@ -118,5 +118,5 @@ const server = createServer(async (req, res) => {
 })
 
 server.listen(port, "0.0.0.0", () => {
-  console.log(`bytesint platform listening on port ${port} -> https://bytesint.xyz`)
+  console.log(`breach.love platform listening on port ${port} -> https://breach.love`)
 })

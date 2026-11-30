@@ -122,11 +122,11 @@ export function Shell({ children }: { children: ReactNode }) {
       <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4">
         <div className="glass mx-auto grid w-full max-w-5xl grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-full px-3 py-2.5 sm:px-7 sm:py-3 md:grid-cols-[1fr_auto_1fr] md:gap-0">
           <div className="flex min-w-0 items-center gap-2 sm:gap-3">
-            <Link to="/" className="flex shrink-0 items-center" aria-label="bytesint.xyz">
+            <Link to="/" className="flex shrink-0 items-center" aria-label="breach.love">
               {logoOk ? (
                 <img
                   src="/logo.gif"
-                  alt="bytesint"
+                  alt="breach"
                   width={44}
                   height={44}
                   className={`object-cover rounded-xl border border-white/10 transition-[width,height] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${compact ? "h-6 w-6 sm:h-7 sm:w-7" : "h-8 w-8 sm:h-10 sm:w-10"}`}
@@ -146,7 +146,7 @@ export function Shell({ children }: { children: ReactNode }) {
                 compact ? "max-w-0 opacity-0" : "max-w-[7.5rem] opacity-100"
               }`}
             >
-              bytesint.xyz
+              breach.love
             </Link>
           </div>
           <nav className="flex items-center justify-center gap-2.5 text-[11px] text-white/70 sm:gap-8 sm:text-sm md:gap-10">
@@ -209,24 +209,24 @@ export function Shell({ children }: { children: ReactNode }) {
           <div>
             <div className="flex items-center gap-3">
               {logoOk ? <img src="/logo.gif" alt="" className="h-9 w-9 object-cover rounded-xl border border-white/10" /> : null}
-              <h3 className="text-2xl font-medium tracking-[-0.04em]">bytesint.xyz</h3>
+              <h3 className="text-2xl font-medium tracking-[-0.04em]">breach.love</h3>
             </div>
             <p className="mt-4 max-w-md text-sm font-light leading-relaxed text-white/70">
               Public, source-linked intelligence for people who need the record next to the claim.
             </p>
             <div className="mt-6 flex items-center gap-4">
-              <BrandLink slug="discord" label="bytesint.xyz on Discord" to="https://discord.gg/T5pZgFbGE" />
-              <BrandLink slug="telegram" label="bytesint.xyz contact" to="/contact" />
+              <BrandLink slug="discord" label="breach.love on Discord" to="https://discord.gg/W79YxXuPV" />
+              <BrandLink slug="telegram" label="breach.love Telegram" to="https://t.me/breachlovee" />
             </div>
           </div>
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
-            <FooterCol title="Community" links={[["Help", "/help"], ["Contact", "/contact"], ["Discord", "https://discord.gg/T5pZgFbGE"]]} />
+            <FooterCol title="Community" links={[["Help", "/help"], ["Contact", "/contact"], ["Discord", "https://discord.gg/W79YxXuPV"]]} />
             <FooterCol title="Resources" links={[["Documentation", "/documentation"], ["Sign in", "/login"], ["Create account", "/register"]]} />
             <FooterCol title="Product" links={[["Pricing", "/pricing"], ["Status", "/status"], ["FAQ", "/faq"]]} />
             <FooterCol title="Legal" links={[["Terms of Service", "/terms"], ["Privacy Policy", "/privacy"], ["Legal notice", "/legal"], ["EULA", "/eula"]]} />
           </div>
           <div className="flex flex-col items-start justify-between gap-4 pt-4 text-sm text-white/60 sm:flex-row sm:items-center lg:col-span-2">
-            <p>© 2026 bytesint.xyz. All rights reserved.</p>
+            <p>© 2026 breach.love. All rights reserved.</p>
             <div className="flex gap-6">
               <Link to="/terms" className="hover:text-white">Terms of Service</Link>
               <Link to="/privacy" className="hover:text-white">Privacy Policy</Link>

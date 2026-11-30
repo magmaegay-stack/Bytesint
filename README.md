@@ -1,4 +1,4 @@
-# bytesint.xyz - OSINT Platform
+# breach.love - OSINT Platform
 
 Cutting-edge OSINT intelligence platform and breach lookup dashboard built with React 18, Vite, TypeScript, and Tailwind CSS.
 

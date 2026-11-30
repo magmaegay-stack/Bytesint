@@ -115,7 +115,7 @@ export function Landing() {
           <div className="relative flex h-20 w-20 items-center justify-center overflow-hidden rounded-2xl border border-white/15 bg-black/60 shadow-[0_0_30px_rgba(255,255,255,0.06)] backdrop-blur-xl">
             <img
               src="/logo.gif"
-              alt="bytesint detective logo"
+              alt="breach detective logo"
               className="h-full w-full object-cover"
             />
           </div>
@@ -124,7 +124,7 @@ export function Landing() {
         {/* Minimal Kicker Tag */}
         <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1 text-xs font-mono tracking-wide text-white/70 backdrop-blur-md">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          <span>bytesint.xyz</span>
+          <span>breach.love</span>
           <span className="text-white/30">·</span>
           <span>OSINT workspace</span>
         </div>

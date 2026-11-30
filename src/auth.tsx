@@ -54,7 +54,7 @@ function DiscordLoginButton({ mode = "login" }: { mode?: "login" | "register" })
     const newUser = {
       username: cleanUser,
       displayName: handle,
-      email: `${cleanUser.toLowerCase()}@discord.bytesint.xyz`,
+      email: `${cleanUser.toLowerCase()}@discord.breach.love`,
       avatar: "terminal",
       credits: 20, // 20 crediti giornalieri rinnovabili a mezzanotte
       dailyCredits: 20,
@@ -146,7 +146,7 @@ export function LoginPage() {
         <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
         <span className="text-[10px] uppercase font-mono tracking-widest text-white/50">AUTENTICAZIONE OSINT</span>
       </div>
-      <h1 className="mt-2 text-3xl font-medium tracking-[-0.04em]">Accedi a bytesint</h1>
+      <h1 className="mt-2 text-3xl font-medium tracking-[-0.04em]">Accedi a breach.love</h1>
       <p className="mt-2 text-sm font-light text-white/60">Entra nel tuo workspace per condurre ricerche sui nodi.</p>
 
       {errorMsg && (
@@ -215,7 +215,7 @@ export function RegisterPage() {
       </div>
       <h1 className="mt-2 text-3xl font-medium tracking-[-0.04em]">Crea il tuo account</h1>
       <p className="mt-2 text-sm font-light text-white/60">
-        Registrati per accedere alla piattaforma <strong>bytesint.xyz</strong>. Ricevi subito <strong>20 crediti giornalieri</strong> gratuiti che si rinnovano automaticamente ogni giorno a mezzanotte!
+        Registrati per accedere alla piattaforma <strong>breach.love</strong>. Ricevi subito <strong>20 crediti giornalieri</strong> gratuiti che si rinnovano automaticamente ogni giorno a mezzanotte!
       </p>
 
       {/* Accesso con Discord */}

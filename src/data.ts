@@ -24,7 +24,7 @@ export const steps = [
     icon: "ph:cpu-bold",
     index: "02",
     title: "Autonomous Graph Resolution",
-    copy: "bytesint.xyz cross-references 120+ public databases, historical leak vaults, and live APIs in parallel sub-second threads.",
+    copy: "breach.love cross-references 120+ public databases, historical leak vaults, and live APIs in parallel sub-second threads.",
   },
   {
     icon: "ph:shield-check-bold",
@@ -36,8 +36,8 @@ export const steps = [
 
 export const questions = [
   {
-    q: "What makes bytesint.xyz different from other OSINT tools?",
-    a: "bytesint.xyz combines live API telemetry with an indexed repository of over 15.8 billion breach and leak records. Instead of fragmented single-lookup tools, our federated MultiSearch correlates identities across gaming, financial, network, and social nodes in one unified intelligence dashboard.",
+    q: "What makes breach.love different from other OSINT tools?",
+    a: "breach.love combines live API telemetry with an indexed repository of over 15.8 billion breach and leak records. Instead of fragmented single-lookup tools, our federated MultiSearch correlates identities across gaming, financial, network, and social nodes in one unified intelligence dashboard.",
   },
   {
     q: "How does the credit system work?",
@@ -45,7 +45,7 @@ export const questions = [
   },
   {
     q: "Are searches logged or tracked?",
-    a: "No. bytesint.xyz adheres to a strict Zero-Log RAM-Only policy. Lookups are executed through encrypted transit corridors and are never stored on persistent disks or linked to your real identity.",
+    a: "No. breach.love adheres to a strict Zero-Log RAM-Only policy. Lookups are executed through encrypted transit corridors and are never stored on persistent disks or linked to your real identity.",
   },
   {
     q: "What platforms can be cross-referenced?",
